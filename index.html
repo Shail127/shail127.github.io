@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Shail Singh</title>
+<meta name="claude:search" content="Professional profile website of Shail Singh, a quantitative researcher. It opens on a deep blue panel with a 3D surface of two assets' joint returns that visitors can rotate and reshape with a correlation slider. Below are experience, projects, education, skills and contact details in a clean two-column layout. Also known as a portfolio, resume or CV site.">
+<meta name="description" content="Shail Singh: quantitative research, statistics, machine learning and NLP.">
+<link rel="canonical" href="https://shail127.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shail127.github.io/">
+<meta property="og:site_name" content="Shail Singh">
+<meta property="og:title" content="Shail Singh | Portfolio">
+<meta property="og:description" content="Quantitative research, machine learning and NLP: experience, projects and skills.">
+<meta property="og:image" content="https://shail127.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Shail Singh, quantitative researcher, beside a 3D surface of two assets' returns">
+<meta name="author" content="Shail Singh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e131c);--ink:light-dark(#141a26,#e9edf4);--soft:light-dark(#525c6e,#a5afc0);--rule:light-dark(#d5dae3,#2c3546);--blue:light-dark(#1b4aa8,#8fb4f5);--deep:#10295c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.012em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,64px);letter-spacing:-.025em}h2{font-size:clamp(28px,3vw,36px)}h3{font-size:22px;line-height:1.25}
+p{max-width:66ch}ul{padding:0;list-style:none}a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.in{max-width:1200px;margin:auto;padding-inline:max(16px,3vw)}
+.deep{background:var(--deep);color:#fff}.deep a{color:#fff}.deep :focus-visible{outline-color:#fff}.deep .soft{color:#c6d3ec}.soft{color:var(--soft)}
+nav{position:sticky;top:0;z-index:3;background:var(--deep)}nav .in{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;font-size:16px;line-height:56px;text-decoration:none}nav a:first-child{font-weight:600;margin-right:auto}nav a:hover{text-decoration:underline}
+.hero{overflow:hidden}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 40px;align-items:center;min-height:min(680px,calc(100svh - 56px));padding-block:32px 40px}
+.who{display:grid;gap:20px}.big{font-size:21px;line-height:1.45}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn,button{font:500 16px/1.2 "Schibsted Grotesk",Arial,sans-serif;min-height:46px;padding:13px 20px;border:1px solid currentColor;border-radius:4px;background:none;color:inherit;text-decoration:none;cursor:pointer}
+.deep .main{background:#fff;color:var(--deep);border-color:#fff}.blue{background:var(--deep);color:#fff!important;border-color:light-dark(var(--deep),#5673b0)}.btn:hover,button:hover{text-decoration:underline}
+#stage{position:relative;height:clamp(290px,38vw,470px);touch-action:pan-y;cursor:grab}#stage:active{cursor:grabbing}canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage span{position:absolute;left:0;top:0;font-size:14px;color:#c6d3ec;white-space:nowrap;pointer-events:none}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) 3.2em;gap:14px;align-items:center;font-weight:500}input{width:100%;height:44px;accent-color:#fff}output{text-align:right;font-variant-numeric:tabular-nums}
+figcaption{font-size:15px;line-height:1.5;color:#c6d3ec}figcaption b{color:#fff;font-weight:600}
+section{padding-block:clamp(44px,5.5vw,76px)}
+main section .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.35fr);gap:26px 48px;border-top:0}
+main section+section .in{position:relative}main section+section .in::before{content:"";position:absolute;top:calc(-1*clamp(44px,5.5vw,76px));left:max(16px,3vw);right:max(16px,3vw);border-top:1px solid var(--rule)}
+h2{position:sticky;top:84px;align-self:start}
+.items{display:grid;gap:44px}.item{display:grid;gap:12px}.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;align-items:baseline}.head span{color:var(--soft);font-size:16px}
+.org{color:var(--blue);font-weight:500}.dots li{position:relative;padding-left:20px;margin-top:6px;max-width:68ch}.dots li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;background:var(--blue)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 24px;border-block:1px solid var(--rule);padding-block:16px}.nums b{display:block;font-size:30px;line-height:1.15;font-weight:600}.nums span{font-size:15px;color:var(--soft)}
+.sk li{display:grid;grid-template-columns:12em minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--rule)}.sk li:first-child{border:0;padding-top:4px}.sk b{font-weight:600}
+.con{display:grid;gap:18px}.mail{font-size:clamp(21px,3.6vw,38px);font-weight:600;overflow-wrap:anywhere;justify-self:start}
+@media(max-width:820px){.hero .in,main section .in{grid-template-columns:minmax(0,1fr)}.hero .in{padding-top:36px}h2{position:static}.sk li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}nav .in{gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav aria-label="Main" class="deep"><div class="in"><a href="#top">Shail Singh</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header id="top" class="hero deep"><div class="in">
+<div class="who"><h1>Shail Singh</h1>
+<p class="big">Quantitative researcher working with statistics, machine learning and financial text.</p>
+<p class="soft">Project Associate at the AlphaGrep Quantitative Research Lab, IIT Madras. I take research from raw data to a tested result. Based in Chennai, India.</p>
+<div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="https://linkedin.com/in/shail-siingh">LinkedIn</a><a class="btn" href="https://github.com/Shail127">GitHub</a></div></div>
+<figure id="fig"><div id="stage"><canvas id="cv" role="img" aria-label="3D surface showing how likely each pair of returns is for two assets"></canvas><span id="la">Return of asset A</span><span id="lb">Return of asset B</span></div>
+<label class="ctl" for="rho">Correlation<input id="rho" type="range" min="-90" max="90" step="5" value="60"><output id="ro" for="rho"></output></label>
+<figcaption>How two assets move together. If each has 20% volatility, an equal mix of both has <b id="pv"></b>. Drag the surface to turn it.</figcaption></figure>
+</div></header>
+<main>
+<section id="experience"><div class="in"><h2>Experience</h2><div class="items">
+<div class="item"><div class="head"><h3>Project Associate</h3><span>Nov 2026 to present</span></div><p class="org">AlphaGrep Quantitative Research Lab, Wadhwani School of Data Science and AI, IIT Madras</p>
+<ul class="dots"><li>Research stock market prediction for companies listed on the Bombay Stock Exchange, combining price data with signals from text.</li><li>Use NLP and large language models to turn financial text into model features.</li><li>Evaluate signals with out-of-sample tests and backtests.</li></ul><p class="soft">The project is confidential, so further details are not shown here.</p></div>
+<div class="item"><div class="head"><h3>Research Intern</h3><span>2026</span></div><p class="org">Indian Institute of Management Indore, with Prof. Aditya Maheshwari</p>
+<ul class="dots"><li>Built the pipeline that turns raw news from many sources into daily, model-ready data.</li><li>Scored news sentiment with Llama 3.2 3B and FinBERT.</li><li>Implemented seven forecasting models: LSTM, GRU, Transformer, a Mamba-inspired model, XGBoost, ARIMA and SARIMA.</li></ul><p>Working paper: <i>The Impact of CBDC-Related Sentiment on Cryptocurrency Return Forecasting</i></p></div>
+<div class="item"><div class="head"><h3>Machine Learning Intern</h3><span>Oct 2024</span></div><p class="org">Prodigy Infotech</p><ul class="dots"><li>Built a regression model on more than 13,000 real estate records.</li><li>Grouped over 200 customers into 3 segments with K-Means clustering.</li></ul></div>
+</div></div></section>
+<section id="projects"><div class="in"><h2>Projects</h2><div class="items">
+<div class="item"><div class="head"><h3>Portfolio risk dashboard</h3><span>Python, Streamlit, Plotly, yfinance</span></div>
+<p>A live web app that shows how much risk a portfolio carries. It pulls historical prices from Yahoo Finance and computes return, volatility, Sharpe ratio, Value-at-Risk, drawdown and correlations with market benchmarks. Data quality is checked automatically and results export to CSV.</p><div class="btns"><a class="btn blue" href="https://portfolio-risk-dashboard-1.streamlit.app">Open the live app</a></div></div>
+<div class="item"><div class="head"><h3>Credit risk analysis</h3><span>Python, XGBoost, LightGBM, Keras</span></div>
+<p>A model that predicts whether a loan is approved, pending or rejected. I engineered financial-stress features such as debt-to-income and a composite credit score, then compared Random Forest, XGBoost, LightGBM and a neural network. Tuned XGBoost gave the scores below.</p>
+<div class="nums"><div><b>5,000</b><span>customer records</span></div><div><b>46 to 17</b><span>attributes, after selection</span></div><div><b>0.876</b><span>macro AUC, up from 0.808</span></div><div><b>73.8%</b><span>accuracy</span></div></div></div>
+</div></div></section>
+<section id="education"><div class="in"><h2>Education</h2><div class="items">
+<div class="item"><div class="head"><h3>M.Sc. Statistics and Operations Research</h3><span>2024 to 2026</span></div><p class="org">University of Hyderabad</p><p>Probability, statistical inference, generalized linear models, Bayesian analysis and machine learning.</p></div>
+<div class="item"><div class="head"><h3>B.Sc. Mathematics</h3><span>2021 to 2024</span></div><p class="org">DSPMU, Ranchi</p><p>CGPA 8.56 out of 10.</p></div>
+<div class="item"><h3>Workshops and activities</h3><ul class="dots"><li>IIT Kanpur Workshop on Statistical Methods and Data Science.</li><li>University of Hyderabad Data Science Hackathon, in a team that worked on an NLP chatbot.</li></ul></div>
+</div></div></section>
+<section id="skills"><div class="in"><h2>Skills</h2><ul class="sk">
+<li><b>Statistics</b><span>Inference, regression, generalized linear models, Bayesian analysis, ARIMA and SARIMA</span></li>
+<li><b>Quantitative finance</b><span>Backtesting, Value-at-Risk, Sharpe ratio, drawdown, credit risk, sentiment signals</span></li>
+<li><b>Machine learning</b><span>PyTorch, TensorFlow/Keras, Scikit-learn, XGBoost, LightGBM, LSTM, GRU, Transformers</span></li>
+<li><b>Language models</b><span>Hugging Face, Llama, FinBERT, embeddings</span></li>
+<li><b>Programming and data</b><span>Python, Pandas, NumPy, R, SQL, Git, Jupyter, Streamlit, Plotly, Power BI</span></li></ul></div></section>
+</main>
+<footer id="contact" class="deep"><section><div class="in con"><h2 style="position:static">Contact</h2><p class="soft">For research, roles or collaboration, email is the best way to reach me.</p>
+<a class="mail" href="mailto:shailsingh3333@gmail.com">shailsingh3333@gmail.com</a><p>Chennai, India</p>
+<div class="btns"><button id="copy" class="main" type="button">Copy email</button><a class="btn" href="https://linkedin.com/in/shail-siingh">LinkedIn</a><a class="btn" href="https://github.com/Shail127">GitHub</a></div></div></section></footer>
+<script>
+{
+const $=i=>document.getElementById(i),cv=$('cv'),st=$('stage'),rho=$('rho'),gl=cv.getContext('webgl',{antialias:true});
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,n=120;
+// Bivariate normal density, computed in the shader so the slider reshapes it instantly.
+const VS=`precision highp float;attribute vec2 g;uniform float r,yaw,asp;varying vec3 nn;varying vec2 q;varying float h;
+float f(vec2 p){p*=3.;return exp(-(p.x*p.x-2.*r*p.x*p.y+p.y*p.y)/(2.*(1.-r*r)));}
+void main(){q=g;h=f(g);float e=.01,k=.95;nn=normalize(vec3(-k*(f(g+vec2(e,0.))-f(g-vec2(e,0.)))/(2.*e),1.,-k*(f(g+vec2(0.,e))-f(g-vec2(0.,e)))/(2.*e)));
+float c=cos(yaw),s=sin(yaw);vec3 p=vec3(g.x*c-g.y*s,h*k-.3,g.x*s+g.y*c);float a=.5;p=vec3(p.x,p.y*cos(a)-p.z*sin(a),p.y*sin(a)+p.z*cos(a));
+float w=4.6-p.z;gl_Position=vec4(p.x*3.05*min(1.32/asp,1.),(p.y+.2)*3.05*min(asp,1.32),(p.z*-.2)*w,w);}`;
+const FS=`#extension GL_OES_standard_derivatives:enable
+precision highp float;varying vec3 nn;varying vec2 q;varying float h;
+float ln(float v,float w){float d=fwidth(v);return 1.-smoothstep(d*w,d*(w+1.),abs(fract(v-.5)-.5));}
+void main(){vec3 lo=vec3(.10,.22,.46),mi=vec3(.36,.56,.88),hi=vec3(.95,.975,1.);vec3 c=h<.45?mix(lo,mi,h/.45):mix(mi,hi,(h-.45)/.55);
+float l=max(dot(normalize(nn),normalize(vec3(-.55,.75,.35))),0.);c*=.62+.5*l;
+float g=max(ln(q.x*10.,.2),ln(q.y*10.,.2));c=mix(c,mix(vec3(.75,.85,1.),vec3(.1,.2,.45),smoothstep(.35,.7,h)),g*.3);gl_FragColor=vec4(c,1.);}`;
+let U=null,yaw=.7,drag=null,raf=0,seen=true,touched=false,shown=.6;
+if(gl&&gl.getExtension('OES_standard_derivatives')){const s=(t,x)=>{const o=gl.createShader(t);gl.shaderSource(o,x);gl.compileShader(o);return o},p=gl.createProgram();gl.attachShader(p,s(gl.VERTEX_SHADER,VS));gl.attachShader(p,s(gl.FRAGMENT_SHADER,FS));gl.linkProgram(p);
+ if(gl.getProgramParameter(p,gl.LINK_STATUS)){gl.useProgram(p);const V=[],I=[];for(let j=0;j<=n;j++)for(let i=0;i<=n;i++){V.push(i/n*2-1,j/n*2-1);if(i<n&&j<n){const a=j*(n+1)+i;I.push(a,a+1,a+n+1,a+1,a+n+2,a+n+1)}}
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(V),gl.STATIC_DRAW);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(I),gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);gl.bindAttribLocation(p,0,'g');gl.linkProgram(p);gl.useProgram(p);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);gl.enable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);U={};for(const k of['r','yaw','asp'])U[k]=gl.getUniformLocation(p,k)}else console.error(gl.getProgramInfoLog(p))}
+if(!U)st.remove();
+// Same projection as the shader, used to hang the axis labels on the front edges.
+function spot(el,x,y,asp,W,H){const c=Math.cos(yaw),s=Math.sin(yaw),X=x*c-y*s,Y=-.3,Z=x*s+y*c,a=.5,py=Y*Math.cos(a)-Z*Math.sin(a),pz=Y*Math.sin(a)+Z*Math.cos(a),w=4.6-pz;
+ const sx=(X*3.05*Math.min(1.32/asp,1)/w+1)/2*W,sy=(1-(py+.2)*3.05*Math.min(asp,1.32)/w)/2*H,b=el.offsetWidth;el.style.transform=`translate(${Math.max(0,Math.min(W-b,sx-b/2))}px,${Math.min(H-22,sy-6)}px)`}
+function draw(t){raf=0;if(!U)return;const W=st.clientWidth,H=st.clientHeight,k=Math.min(devicePixelRatio||1,2),w=W*k|0,h=H*k|0;if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}
+ const target=rho.value/100;shown=calm||Math.abs(target-shown)<.002?target:shown+(target-shown)*.16;
+ if(!calm&&!touched)yaw=.7+.28*Math.sin(t/4200);
+ gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniform1f(U.r,shown);gl.uniform1f(U.yaw,yaw);gl.uniform1f(U.asp,W/H);gl.drawElements(gl.TRIANGLES,n*n*6,gl.UNSIGNED_SHORT,0);
+ const c=Math.cos(yaw),s=Math.sin(yaw);spot($('la'),0,(c>0?1:-1)*1.4,W/H,W,H);spot($('lb'),(s>0?1:-1)*1.4,0,W/H,W,H);
+ if(seen&&(shown!==target||(!calm&&!touched)))wake()}
+function wake(){if(!raf)raf=requestAnimationFrame(draw)}
+function say(){const r=rho.value/100;$('ro').textContent=(r<0?'−':'')+Math.abs(r).toFixed(2);$('pv').textContent=(20*Math.sqrt((1+r)/2)).toFixed(1)+'% volatility';wake()}
+rho.addEventListener('input',say);
+st.addEventListener('pointerdown',e=>{drag=[e.clientX,yaw];touched=true;try{st.setPointerCapture(e.pointerId)}catch{}});
+st.addEventListener('pointermove',e=>{if(drag){yaw=drag[1]-(e.clientX-drag[0])*.008;wake()}});for(const v of['pointerup','pointercancel'])st.addEventListener(v,()=>drag=null);
+const io=new IntersectionObserver(a=>{seen=a[0].isIntersecting;if(seen)wake()});io.observe($('fig'));const ro=new ResizeObserver(wake);ro.observe($('fig'));
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('shailsingh3333@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email',2000)});
+const hot=window.claude?.hot,go=d=>{if(d?.rho)rho.value=d.rho;say()};hot?.snapshot?.(()=>({rho:rho.value}));hot?.ready?hot.ready(go):go(hot?.data);
+}
+</script></body></html>
